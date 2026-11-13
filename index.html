@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cotizador</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="fuentes" rel="stylesheet" href="">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="barra">
+    <img id="logoBarra" class="barra-logo" alt="">
+    <nav class="tabs" id="tabs">
+      <button data-tab="nueva" class="activa">Nueva propuesta</button>
+      <button data-tab="historial">Historial y dashboard</button>
+      <button data-tab="config">Configuración</button>
+    </nav>
+    <div class="barra-dolar" id="chipDolar"></div>
+  </header>
+  <div id="aviso"></div>
+  <main id="vista"></main>
+</div>
+<div id="modal" hidden></div>
+<div id="toast" hidden></div>
+<div id="printRoot"></div>
+<script src="app.js"></script>
+</body>
+</html>
