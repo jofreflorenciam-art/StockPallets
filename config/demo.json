@@ -11,6 +11,34 @@
       { "nombre": "Ejecutivo de ejemplo (completar)", "cargo": "Ventas", "email": "ventas@stockdemateriales.com.ar", "telefono": "+54 9 261 679 7599" }
     ]
   },
+  "clientes": [
+    { "empresa": "Cliente de ejemplo SA", "cuit": "30-00000000-0", "contacto": "Persona de ejemplo", "email": "compras@ejemplo.com", "telefono": "261 000 0000" },
+    { "empresa": "Bodega de ejemplo", "cuit": "30-11111111-1", "contacto": "Otra persona", "email": "bodega@ejemplo.com", "telefono": "261 111 1111" }
+  ],
+  "condiciones": [
+    { "condicion": "Plazo de entrega", "opcion": "Modelos estándar de pallets, disponibilidad inmediata. Modelos especiales, a partir de 48 hs de recibida la orden de compra. Para insumos de embalaje, de 1 a 5 días hábiles de recibida la orden de compra.", "orden": 1 },
+    { "condicion": "Plazo de entrega", "opcion": "Modelos estándar, disponibilidad inmediata. Modelos especiales, a partir de 72 hs de recibida la orden de compra.", "orden": 2 },
+    { "condicion": "Plazo de entrega", "opcion": "Disponibilidad inmediata. Entrega dentro de las 24 hs de recibida la orden de compra.", "orden": 3 },
+    { "condicion": "Plazo de entrega", "opcion": "A convenir según necesidad del cliente.", "orden": 4 },
+    { "condicion": "Stock de seguridad", "opcion": "Se pueden coordinar días y horarios fijos de entrega, semanales, mensuales, etc. Se puede armar un stock de seguridad en nuestra planta, sin compromiso de compra, con disposición de ese material para entrega inmediata. La finalidad es evitar quiebres de stock.", "orden": 1 },
+    { "condicion": "Stock de seguridad", "opcion": "Se pueden coordinar días y horarios fijos de entrega, semanales, mensuales, etc.", "orden": 2 },
+    { "condicion": "Medios de pago", "opcion": "Cheques físicos, cheques electrónicos, transferencias, Programa PYME Nación, Nación Conecta, Mercado Pago.", "orden": 1 },
+    { "condicion": "Medios de pago", "opcion": "Cheques electrónicos, transferencias, Programa PYME Nación, Nación Conecta.", "orden": 2 },
+    { "condicion": "Plazos de pago", "opcion": "Contado, 30 días. Para brindar mayor flexibilidad, ofrecemos la posibilidad de financiar las compras hasta en 90 días, con una tasa del 2% mensual sobre el precio de lista, manteniendo la modalidad de pago.", "orden": 1 },
+    { "condicion": "Plazos de pago", "opcion": "Contado junto con la entrega del material.", "orden": 2 },
+    { "condicion": "Plazos de pago", "opcion": "60 días fecha de factura.", "orden": 3 },
+    { "condicion": "Plazos de pago", "opcion": "30 días de fecha de factura, con entrega anticipada de valores.", "orden": 4 },
+    { "condicion": "Formas de pago", "opcion": "Se debe ingresar el pago, valores a plazo u otros medios contra retiro o entrega del material.", "orden": 1 },
+    { "condicion": "Formas de pago", "opcion": "Se debe ingresar el pago, valores a plazo u otros medios antes de la entrega del material.", "orden": 2 },
+    { "condicion": "Formas de pago", "opcion": "Los valores indicados son de contado. En caso de requerir financiación se debe sumar un 2% por cada cuota-mes adicionada. Los valores a plazo deben ser ingresados contra entrega del material.", "orden": 3 },
+    { "condicion": "Validez de la oferta", "opcion": "{validez} días.", "orden": 1 },
+    { "condicion": "Forma de entrega", "opcion": "A acordar con el comprador. El valor no incluye envío. En caso de necesitar el servicio de flete, se cotiza con valores accesibles al lugar de entrega.", "orden": 1 },
+    { "condicion": "Forma de entrega", "opcion": "A coordinar con el comprador. El valor no incluye envío.", "orden": 2 },
+    { "condicion": "Forma de entrega", "opcion": "A acordar con el comprador. El valor incluye envío dentro de la zona Gran Mendoza.", "orden": 3 },
+    { "condicion": "Forma de entrega", "opcion": "Entrega sin cargo en el Gran Mendoza. Otras distancias, a cotizar.", "orden": 4 },
+    { "condicion": "Tratamiento térmico", "opcion": "Según normas NIMF 15. Incluye trazabilidad, homologación, aranceles y sellado por unidad, según normativa vigente del SENASA.", "orden": 1 },
+    { "condicion": "Tratamiento térmico", "opcion": "Según normas NIMF 15. Incluye trazabilidad, homologación y sellado por unidad, según normativa vigente del SENASA.", "orden": 2 }
+  ],
   "tarifas": [
     { "codigo": "FS-01", "categoria": "Film stretch", "producto": "Film stretch 50 cm manual", "unidad": "kg", "usd": 2.45, "presentacion": "Rollo 4 kg", "cantPres": 4 },
     { "codigo": "FS-02", "categoria": "Film stretch", "producto": "Film stretch 50 cm coreless", "unidad": "kg", "usd": 4.76, "presentacion": "", "cantPres": "" },

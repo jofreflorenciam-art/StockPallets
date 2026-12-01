@@ -32,8 +32,8 @@
     "googleFonts": "https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
   },
   "logos": {
-    "color": "assets/logo.svg",
-    "blanco": "assets/logo-blanco.svg"
+    "color": "assets/logo-stock.svg",
+    "blanco": "assets/logo-stock-blanco.svg"
   },
   "documento": {
     "tituloArchivo": "Cotización Stock Pallets",
