@@ -98,11 +98,29 @@ details.carta[open] summary { margin-bottom: 12px; }
 .check { display: flex; align-items: center; gap: 8px; font-size: 13.5px; margin-top: 10px; }
 .check input { width: 16px; height: 16px; accent-color: var(--teal-oscuro); }
 
+.combo { position: relative; }
+.combo-lista { position: absolute; left: 0; right: 0; top: 100%; z-index: 10; margin-top: 4px; max-height: 260px; overflow-y: auto; background: #fff; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,.1), 0 18px 40px -16px rgba(0,0,0,.45); }
+.combo-op { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; width: 100%; background: none; border: 0; padding: 8px 12px; text-align: left; font-size: 13.5px; }
+.combo-op span { color: var(--gris); font-size: 12px; text-align: right; }
+.combo-op:hover, .combo-op.sel { background: var(--teal-claro); }
+.combo-nada { padding: 9px 12px; font-size: 12.5px; color: var(--gris); }
+
+.cond { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 14px; padding: 11px 0; border-bottom: 1px dashed var(--borde); }
+.cond:first-child { padding-top: 0; }
+.cond:last-child { border-bottom: 0; padding-bottom: 0; }
+.cond-tit { display: flex; align-items: center; gap: 8px; font-family: var(--f-titulos), sans-serif; font-weight: 600; font-size: 13px; align-self: start; padding-top: 5px; }
+.cond-tit input { width: 16px; height: 16px; flex: none; accent-color: var(--teal-oscuro); }
+.cond select { padding: 5px 8px; font-size: 12.5px; }
+.cond textarea { grid-column: 2; font-size: 13px; }
+.cond.fuera select, .cond.fuera textarea { display: none; }
+.cond.fuera .cond-tit { color: var(--gris); font-weight: 500; }
+
 .pie-editor { padding: 22px 26px; border-top: 1px solid var(--borde); background: var(--humo); border-radius: 0 0 10px 10px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .exito { flex: 1; background: #e7f6ec; color: #14532d; border-left: 5px solid #1f9d55; padding: 14px 18px; border-radius: 4px; }
 .exito strong { font-family: var(--f-titulos), sans-serif; font-size: 15px; display: block; margin-bottom: 2px; }
 .exito .acciones { margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap; }
 
+.exito .ayuda-pdf { margin: 10px 0 0; font-size: 12.5px; }
 .previa { position: sticky; top: 86px; }
 .previa-tit { font-family: var(--f-titulos), sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gris); margin-bottom: 10px; display: flex; justify-content: space-between; }
 .previa-marco { max-height: calc(100vh - 130px); overflow-y: auto; border-radius: 3px; box-shadow: 0 2px 4px rgba(0,0,0,.08), 0 22px 44px -24px rgba(0,0,0,.4); }
@@ -134,7 +152,10 @@ details.carta[open] summary { margin-bottom: 12px; }
 .hoja .h-firma { margin-top: 26px; break-inside: avoid; }
 .hoja .h-firma .nom { font-family: var(--f-titulos), sans-serif; font-weight: 700; font-size: 14px; }
 .hoja .h-firma div { font-size: 12.5px; color: #444; }
-.hoja .h-cond { margin-top: 30px; padding-top: 16px; border-top: 1px solid #cfcfcf; }
+.hoja .h-cond { margin-top: 30px; }
+/* Título y primera condición van juntos: si no entran al pie, pasan los dos a la hoja siguiente.
+   La línea divisoria va en este bloque para que no quede sola en la hoja anterior. */
+.hoja .h-cond-ini { display: flow-root; padding-top: 16px; border-top: 1px solid #cfcfcf; break-inside: avoid; page-break-inside: avoid; }
 .hoja .h-cond h3 { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 10px; color: var(--teal-oscuro); }
 .hoja .h-cond p { font-size: 11.5px; line-height: 1.45; margin-bottom: 6px; break-inside: avoid; }
 .hoja .h-pie { margin-top: 26px; padding-top: 12px; border-top: 3px solid var(--tinta); font-size: 11px; color: #444; display: flex; justify-content: space-between; gap: 20px; break-inside: avoid; }
@@ -219,6 +240,8 @@ table.lista .num { text-align: right; white-space: nowrap; font-variant-numeric:
   .cab-lineas { display: none; }
   .linea { grid-template-columns: 1fr 1fr 28px; }
   .linea > :first-child { grid-column: 1 / -1; }
+  .cond { grid-template-columns: 1fr; }
+  .cond textarea { grid-column: 1; }
   .linea .sub { grid-column: 1 / 3; text-align: left; padding-top: 0; }
   .previa-marco .hoja { zoom: .44; }
 }
